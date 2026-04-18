@@ -1,0 +1,16 @@
+name: Other
+description: Anything that doesn't fit the other categories
+labels: ["triage"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Please describe your inquiry.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context

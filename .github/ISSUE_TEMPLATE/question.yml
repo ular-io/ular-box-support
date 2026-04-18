@@ -1,0 +1,28 @@
+name: Question / Q&A
+description: Ask a question about how to use UlarBox
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Tip:** For open-ended discussions, try [GitHub Discussions](https://github.com/ular-io/ular-box-support/discussions) instead.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: What Have You Tried?
+      description: Describe what you've already attempted.
+
+  - type: input
+    id: version
+    attributes:
+      label: UlarBox Version
+      placeholder: e.g. 1.2.0
